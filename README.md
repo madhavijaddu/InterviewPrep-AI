@@ -28,7 +28,7 @@ An AI-powered interview preparation platform designed to help students and fresh
 | Backend | FastAPI |
 | Database | MySQL |
 | AI Integration | Google Gemini API |
-| PDF Processing | PyMuPDF |
+| PDF Processing | pypdf |
 | API Communication | REST APIs, Requests, JSON |
 | Data Validation | Pydantic |
 | Version Control | Git and GitHub |
